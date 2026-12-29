@@ -1,0 +1,5 @@
+name: "mochi-colab"
+title: "麻薯的云端算力"
+description: "按需检查 Google Colab 连接，验证 T4 运算，运行获准的短时 Python 任务，回收产物并核对会话。"
+category: "Development"
+include_in_prompt: false
